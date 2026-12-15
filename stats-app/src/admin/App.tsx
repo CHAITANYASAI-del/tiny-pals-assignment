@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
-import { RiBookOpenLine, RiCursorLine, RiDashboardLine, RiDownload2Line, RiFileListLine, RiFingerprintLine, RiFlagLine, RiGlobalLine, RiLinksLine, RiListCheck2, RiLockLine, RiPulseLine, RiRefreshLine, RiRepeatLine, RiCloseLine, RiCheckLine, RiArrowRightLine } from '@remixicon/react'
+import { RiBookOpenLine, RiCursorLine, RiDashboardLine, RiDownload2Line, RiFileListLine, RiFingerprintLine, RiFlagLine, RiGlobalLine, RiLinksLine, RiListCheck2, RiLockLine, RiPulseLine, RiRefreshLine, RiRepeatLine, RiCloseLine, RiCheckLine, RiArrowRightLine, RiDeleteBin6Line } from '@remixicon/react'
 import { Bands } from '@/ui/fp'
 import { CONTACT_LABEL, DEFINITIONS, EVENT_LABEL, SECTIONS, avg, buildSessions, byDim, cohorts, countryName, dayKey, flag, fmtSecs, funnel, p75, pct, secLabel, sectionStats, summary, tally, type DimRow, type Ev, type Rec, type Session } from './metrics'
 import { BarList, Empty, Funnel, GlobalTip, HourGrid, Kpi, Line, Meter, Panel, Seg, Table, fmt, type Col } from './ui'
@@ -148,6 +148,7 @@ export default function App() {
         <button type="button" className="adm-mini" onClick={() => setShowBots(!showBots)}>Automated visits: {showBots ? 'shown' : 'hidden'}</button>
         {canTouch && !demo && <button type="button" className="adm-mini" onClick={() => { setTouchMsg(''); enableTouchId().then(() => { setCanTouch(false); setPasskeys((n) => n + 1); setTouchMsg('Touch ID is on for this device.') }).catch(() => setTouchMsg('Touch ID was not turned on.')) }}><RiFingerprintLine size={14} /> Turn on Touch ID</button>}
         {touchMsg && <div className="adm-mini" role="status">{touchMsg}</div>}
+        {!demo && <button type="button" className="adm-mini" data-tip="Deletes every visit except ones from the ?ref=cherish link" onClick={() => { if (!confirm('Delete all recorded visits except ones from the ?ref=cherish link? This cannot be undone.')) return; fetch('/api/flush', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ keep: 'cherish' }) }).then((r) => r.json()).then((j) => { alert(`Cleared ${j.deleted ?? 0} visits, kept ${j.kept ?? 0} from Cherish's link.`); setRecs(new Map()); since.current = 0; load() }).catch(() => alert('Could not clear visits.')) }}><RiDeleteBin6Line size={14} /> Clear test visits</button>}
         {!demo && <button type="button" className="adm-mini" onClick={logout}><RiLockLine size={14} /> Lock</button>}
       </div>
     </aside>
