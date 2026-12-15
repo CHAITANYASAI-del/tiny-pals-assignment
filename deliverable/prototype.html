@@ -1133,7 +1133,11 @@ body.embed{background:transparent}
 
 /* hero video sits lower: Tinu clears the nav */
 #paywall .hero-media{background:#0E2236}
+#paywall .hero-media::after{background:linear-gradient(180deg,rgba(10,31,56,0) 42%,rgba(10,31,56,.6) 70%,#0A1F38 90%)!important}
 #paywall #heroVid{transform:translateY(28px);-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 72px);mask-image:linear-gradient(180deg,transparent 0,#000 72px)}
+
+/* clip the screen to its rounded corners even when the phone is scaled (case study embeds) */
+.screen{clip-path:inset(0 round 46px);isolation:isolate}
 </style>
 </head>
 <body>
