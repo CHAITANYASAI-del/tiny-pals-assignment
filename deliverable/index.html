@@ -48,8 +48,8 @@ h3{font:600 18px/1.3 var(--font);letter-spacing:-.01em;margin-bottom:6px}
 .card p,.card li{font:500 14px/1.6 var(--font);color:var(--ink-3)}
 .card ul{padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .card .src{font:600 12px/1.4 var(--font);color:var(--ink-7);margin-top:12px}
-.stat b{display:block;font:600 34px/1 var(--font);letter-spacing:-.02em;color:var(--link);margin-bottom:8px}
-.stat.night b{color:var(--moon)}
+.stat>b{display:block;font:600 34px/1 var(--font);letter-spacing:-.02em;color:var(--link);margin-bottom:8px}
+.stat.night>b{color:var(--moon)}
 .quote{font:600 18px/1.5 var(--font);color:var(--ink);border-left:3px solid var(--lilac-300);padding:4px 0 4px 20px;margin-top:24px;max-width:760px}
 
 /* flow strip */
@@ -158,7 +158,7 @@ table,.card,.st,.price,.tbl{font-variant-numeric:tabular-nums}
       <div class="kpis">
         <div class="kpi"><b>1 screen</b><span>Opens from “More ›” on Jiyu’s team</span></div>
         <div class="kpi"><b>6 questions</b><span>a parent needs answered before saying yes</span></div>
-        <div class="kpi"><b>3 min + 7 min</b><span>3 min on screen after dinner + 7 min audio-only in bed</span></div>
+        <div class="kpi"><b>3 + 7 min</b><span>3 min on screen after dinner + 7 min audio-only in bed</span></div>
       </div>
       <div class="cta-row"><a class="btn p" href="prototype.html">Open the full prototype ↗</a><a class="btn s" href="#screen">See the annotated screen</a></div>
     </div>
@@ -288,7 +288,7 @@ table,.card,.st,.price,.tbl{font-variant-numeric:tabular-nums}
   <p class="sub"><b>₹2,499 / $42.99</b> is TinyPal’s live annual plan. <b>$79.99 Family Annual</b> and the <b>$69.99</b> add-on come from the brief and have no India price, so the prototype’s India mode uses the live ₹2,499 plan plus my proposed add-on price, rather than an invented Family price.</p>
   <div class="grid3">
     <div class="card"><h3>Make the add-on a trial</h3><p>TinyPal and Moshi already offer 7 days free. A trial makes an unseen product easier to try and leaves today’s total, and main-plan conversion, untouched. It’s its own yearly subscription in the same checkout.</p></div>
-    <div class="card"><h3>India: ₹999/yr</h3><p>Indian anchors: Story Duniya ₹899, Moshi ₹1,999, TinyPal ₹2,499. At ₹999 the add-on is <b>40% of TinyPal’s plan</b>, half of Moshi, and stays under the ₹1,000 mark. Shown as “₹999/year, about ₹19/week, under ₹3 a night”, annual first. Test ₹999 vs ₹1,299.</p></div>
+    <div class="card"><h3>India: ₹999/yr</h3><p>Indian anchors: Story Duniya ₹899, Moshi ₹1,999, TinyPal ₹2,499. At ₹999 the add-on is <b>40% of TinyPal’s plan</b>, half of Moshi, and stays under the ₹1,000 mark. Shown as “7 days free, then ₹999/year”: the full yearly price, never a per-week figure. Test ₹999 vs ₹1,299.</p></div>
     <div class="card"><h3>US: test $69.99 vs $49.99</h3><p>$69.99 is 87% of the brief’s $79.99 plan, above Moshi ($49.99) and at the top of AI story apps ($39.99–69.99). Keep it as control and test $49.99 for attach rate × revenue. A sibling discount (each extra child +50%) fits the “Family” plan.</p></div>
   </div>
 </div></section>
@@ -307,7 +307,7 @@ table,.card,.st,.price,.tbl{font-variant-numeric:tabular-nums}
     </ul></div>
     <div class="card"><h3>Experiments, in order</h3><ul>
       <li><b>A1</b> Trial vs no trial (biggest expected lift).</li>
-      <li><b>A2</b> Hero: Tinu video + “Hear Tinu” vs static image.</li>
+      <li><b>A2</b> Hero: Tinu video + “Hear Tinu’s hello” vs static image.</li>
       <li><b>A3</b> India price: ₹999 vs ₹1,299; US $69.99 vs $49.99.</li>
       <li><b>A4</b> “Next morning” section before vs after the trial timeline.</li>
       <li><b>A5</b> Jiyu’s team: bedtime partner first with “Matches your goal” (in my prototype) vs the original order.</li>
