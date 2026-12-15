@@ -1,0 +1,11 @@
+# Assignment source material from TinyPal (not mine to redistribute)
+Assignment Onboarding.html
+*.mp4
+!deliverable/assets/*.mp4
+*.zip
+
+# Personal notes and local tooling
+Interview-prep.md
+.claude/
+.DS_Store
+Submission-checklist.md
