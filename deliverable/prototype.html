@@ -1261,7 +1261,7 @@ body.embed{background:transparent}
 
           <!-- 3 · How the trial works -->
           <section class="blk" aria-labelledby="h3">
-            <header class="sh"><h3 id="h3">How the trial works</h3><p>7 nights free, with a reminder before you pay</p></header>
+            <header class="sh"><h3 id="h3">How the trial works</h3><p>7 days free, with a reminder before you pay</p></header>
             <div class="trial2">
               <ol class="tl">
                 <li class="on"><span class="nd2"><svg class="hi" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:tick-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m5 14l3.5 3.5L19 6.5"/></svg></span><div><b>Today</b><span>Jiyu’s free trial starts</span></div></li>
@@ -1277,7 +1277,7 @@ body.embed{background:transparent}
             <header class="sh"><h3 id="h5">Questions</h3><p>More help is under Support, top right</p></header>
             <div class="faq">
               <div class="qa"><button aria-expanded="false" aria-controls="qa1" id="qb1">Isn’t a screen at bedtime bad?<svg class="hi" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-down-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18 9s-4.419 6-6 6s-6-6-6-6"/></svg></button><div class="a" id="qa1" role="region" aria-labelledby="qb1"><div><p>There’s no screen at bedtime. The debate is after dinner, at least an hour before sleep. In bed, the story is audio only.</p></div></div></div>
-              <div class="qa"><button aria-expanded="false" aria-controls="qa4" id="qb4">Is Tinu always listening?<svg class="hi" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-down-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18 9s-4.419 6-6 6s-6-6-6-6"/></svg></button><div class="a" id="qa4" role="region" aria-labelledby="qb4"><div><p>No. The mic opens only after a chime, for a few seconds, when Jiyu picks an answer. His voice is never stored.</p></div></div></div>
+              <div class="qa"><button aria-expanded="false" aria-controls="qa4" id="qb4">Is Tinu always listening?<svg class="hi" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-down-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18 9s-4.419 6-6 6s-6-6-6-6"/></svg></button><div class="a" id="qa4" role="region" aria-labelledby="qb4"><div><p>No. The mic opens only after a chime, for a few seconds, when Jiyu picks an answer. The recording is never kept. Only the morning note is, for 7 days.</p></div></div></div>
               <div class="qa"><button aria-expanded="false" aria-controls="qa2" id="qb2">How do I cancel?<svg class="hi" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-down-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18 9s-4.419 6-6 6s-6-6-6-6"/></svg></button><div class="a" id="qa2" role="region" aria-labelledby="qb2"><div><p>Anytime in your <x data-t="store">App Store</x> subscriptions. The bedtime partner renews on its own date, and cancelling it doesn’t touch your plan.</p></div></div></div>
               <div class="qa"><button aria-expanded="false" aria-controls="qa3" id="qb3">What if Jiyu says something worrying?<svg class="hi" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-down-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18 9s-4.419 6-6 6s-6-6-6-6"/></svg></button><div class="a" id="qa3" role="region" aria-labelledby="qb3"><div><p>Tinu stops, gently tells Jiyu to talk to a grown-up he trusts, and lets you know right away.</p></div></div></div>
             </div>
@@ -1485,5 +1485,6 @@ const start = params.get('screen') || 'team';
 if (params.has('scroll')) { go('paywall'); requestAnimationFrame(()=>{ $('#paywall').style.transition='none'; $('#pwScroll').scrollTop = +params.get('scroll'); onScroll(); }); }
 else { if (start==='paywall') { $('#paywall').style.transition='none'; } go(start); requestAnimationFrame(()=>requestAnimationFrame(()=>$('#paywall').style.transition='')); }
 </script>
+<script src="track.js" defer></script>
 </body>
 </html>

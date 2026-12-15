@@ -9,3 +9,7 @@ Interview-prep.md
 .claude/
 .DS_Store
 Cover-note.md
+stats-app/node_modules/
+node_modules/
+.vercel/
+Submission-checklist.md

@@ -24,6 +24,15 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000/index.html. Opening `index.html` directly also works in most browsers.
 
+## Reader analytics
+
+The live site records how the case study is read: sections reached, active time, clicks, and taps inside the embedded prototype phones. It uses no cookies or third parties and stores no IP address. Data goes to a private Vercel Blob store and is shown at `/track`, which is locked by a password (and optionally Touch ID).
+
+- Add `?me` to any page URL once to stop counting your own visits in that browser (`?notme` turns it back on).
+- Add `?ref=name` to a link you send to see which link a visit came from.
+- Setup on Vercel: connect a Blob store (gives `BLOB_READ_WRITE_TOKEN`), then set `STATS_PASSWORD` and `STATS_KEY` (any long random string) in the project's environment variables.
+- The dashboard source is in `stats-app/`; `npm run build` there rebuilds `deliverable/track/` and `deliverable/track.js`.
+
 ## Notes
 
 - The US prices are the brief's: Family Annual $79.99, bedtime partner $69.99/yr. India uses TinyPal's live ₹2,499 annual plan (App Store, checked 15 Dec 2026) plus my proposed ₹999/yr add-on.
