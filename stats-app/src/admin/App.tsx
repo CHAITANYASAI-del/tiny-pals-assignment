@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
-import { RiBookOpenLine, RiCursorLine, RiDashboardLine, RiDownload2Line, RiFileListLine, RiFingerprintLine, RiFlagLine, RiGlobalLine, RiLinksLine, RiListCheck2, RiLockLine, RiPulseLine, RiRefreshLine, RiRepeatLine, RiCloseLine } from '@remixicon/react'
+import { RiBookOpenLine, RiCursorLine, RiDashboardLine, RiDownload2Line, RiFileListLine, RiFingerprintLine, RiFlagLine, RiGlobalLine, RiLinksLine, RiListCheck2, RiLockLine, RiPulseLine, RiRefreshLine, RiRepeatLine, RiCloseLine, RiCheckLine, RiArrowRightLine } from '@remixicon/react'
 import { Bands } from '@/ui/fp'
 import { CONTACT_LABEL, DEFINITIONS, EVENT_LABEL, SECTIONS, avg, buildSessions, byDim, cohorts, countryName, dayKey, flag, fmtSecs, funnel, p75, pct, secLabel, sectionStats, summary, tally, type DimRow, type Ev, type Rec, type Session } from './metrics'
 import { BarList, Empty, Funnel, GlobalTip, HourGrid, Kpi, Line, Meter, Panel, Seg, Table, fmt, type Col } from './ui'
@@ -21,9 +21,9 @@ const post = (action: string, extra = {}) => fetch('/api/auth', { method: 'POST'
 const safe = (k: string, v?: string | null) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v) } catch { /* */ } return null }
 const place = (s: Session) => [s.city, s.regionName, countryName(s.country)].filter(Boolean).join(', ')
 const Wall = () => <div className="adm-wall" aria-hidden><Bands /></div>
-const Dp = ({ size = 40 }: { size?: number }) => <span className="adm-dp" aria-hidden style={{ width: size, height: size, display: 'grid', placeItems: 'center', borderRadius: '50%', background: '#0A1F38', color: '#fff', font: `600 ${Math.round(size * 0.38)}px/1 Inter, sans-serif` }}>TP</span>
+const Dp = ({ size = 40 }: { size?: number }) => <img className="adm-dp" src="/track/assets/avatar-hq.gif" alt={NAME} width={size} height={size} style={{ borderRadius: '50%', objectFit: 'cover' }} />
 
-const NAME = 'TinyPal Kids paywall'
+const NAME = 'Chaitanya Sai'
 const b64 = (b: ArrayBuffer) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
 const unb64 = (s: string) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))
 const hasTouchId = async () => { try { return !!window.PublicKeyCredential && await PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable() } catch { return false } }
@@ -37,34 +37,53 @@ async function enableTouchId() {
 }
 function Lock({ onOk, setupMsg, passkeys }: { onOk: () => void; setupMsg: string; passkeys: number }) {
   const [pw, setPw] = useState(''), [err, setErr] = useState(''), [busy, setBusy] = useState(false), [now, setNow] = useState(new Date()), [touch, setTouch] = useState(false), [hint, setHint] = useState(false)
+  const [mode, setMode] = useState<'idle' | 'touch' | 'checking' | 'success'>('idle'), [shake, setShake] = useState(false)
   useEffect(() => { hasTouchId().then(setTouch); const t = setInterval(() => setNow(new Date()), 1000); return () => clearInterval(t) }, [])
-  const done = () => { safe('tp-me', '1'); onOk() }
+  const done = () => { safe('tp-me', '1'); setMode('success'); setTimeout(onOk, 550) }
+  const bad = (m: string) => { setErr(m); setMode('idle'); setShake(true); setTimeout(() => setShake(false), 500) }
   async function submit(e: FormEvent) {
-    e.preventDefault(); if (!pw || busy) return
-    setBusy(true); setErr('')
-    try { const r = await post('login', { password: pw }); if (r.ok) done(); else { setErr((await r.json()).error || 'Could not sign in.'); setPw('') } } catch { setErr('Could not reach the server.') } finally { setBusy(false) }
+    e.preventDefault(); if (!pw.trim() || busy) return
+    setBusy(true); setErr(''); setMode('checking')
+    try { const r = await post('login', { password: pw }); if (r.ok) done(); else { bad((await r.json()).error || 'Incorrect password'); setPw('') } } catch { bad('Could not reach the server.') } finally { setBusy(false) }
   }
   async function useTouchId() {
     setErr('')
     if (!passkeys) { setErr('Unlock with your password once, then turn on Touch ID in the sidebar.'); return }
+    setMode('touch')
     try {
       const o = await (await post('auth-options')).json()
       const c = await navigator.credentials.get({ publicKey: { challenge: new TextEncoder().encode(o.challenge), rpId: o.rpId, allowCredentials: o.ids.map((id: string) => ({ type: 'public-key', id: unb64(id) })), userVerification: 'required', timeout: 60000 } }) as PublicKeyCredential
       const a = c.response as AuthenticatorAssertionResponse
       const r = await post('auth-verify', { id: b64(c.rawId), authenticatorData: b64(a.authenticatorData), clientDataJSON: b64(a.clientDataJSON), signature: b64(a.signature) })
-      if (r.ok) done(); else setErr((await r.json()).error || 'Touch ID did not match.')
-    } catch { setErr('Touch ID was cancelled.') }
+      if (r.ok) done(); else bad((await r.json()).error || 'Touch ID did not match.')
+    } catch { setMode('idle'); setErr('Touch ID was cancelled.') }
   }
-  const date = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })
-  const time = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true }).replace(/\s?[AP]M/i, '')
-  return <div className="adm-lock"><Wall />
-    <div className="adm-clock"><div className="adm-date">{date}</div><time className="adm-time">{time}</time></div>
-    <form className="adm-who" onSubmit={submit}>
-      <Dp size={92} /><h1>{NAME}</h1>
-      <input className="adm-pill" type="password" aria-label="Password" placeholder="Enter Password" autoComplete="current-password" autoFocus disabled={busy} value={pw} onChange={(e) => setPw(e.target.value)} aria-invalid={!!err} data-bad={!!err || undefined} />
-      <p className="adm-prompt" role={err ? 'alert' : undefined}>{err || setupMsg || (busy ? 'Unlocking…' : hint ? 'The password you chose for this dashboard.' : touch ? 'Touch ID or Enter Password' : 'Enter Password')}</p>
-      <div className="adm-acts">{touch && <button type="button" className="adm-finger" aria-label="Unlock with Touch ID" onClick={useTouchId}><RiFingerprintLine size={22} /></button>}<button type="button" className="adm-hint" onClick={() => setHint(!hint)}>Password hint</button></div>
-    </form></div>
+  const time = now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', hour12: false })
+  const date = now.toLocaleDateString([], { weekday: 'long', day: 'numeric', month: 'long' })
+  const label = mode === 'touch' ? 'Touch the sensor…' : mode === 'checking' ? 'Checking…' : mode === 'success' ? 'Unlocked' : touch ? 'Touch ID or Enter Password' : 'Enter Password'
+  return <div className={`yd-lock${mode === 'success' ? ' yd-out' : ''}`}>
+    <div className="yd-veil" />
+    <div className="yd-inner">
+      <div className="yd-clock"><div className="yd-date">{date}</div><div className="yd-time">{time}</div></div>
+      <div className="yd-who">
+        <div className={`yd-avatar${mode === 'touch' ? ' yd-scan' : ''}`}>
+          <img src="/track/assets/avatar-hq.gif" alt="" />
+          {mode === 'success' && <span className="yd-ok yd-pop"><RiCheckLine size={16} aria-hidden /></span>}
+        </div>
+        <div className="yd-name">{NAME}</div>
+        <form onSubmit={submit} className={`yd-form${shake ? ' yd-shake' : ''}`}>
+          <input type="password" value={pw} onChange={(e) => { setPw(e.target.value); if (err) setErr('') }} disabled={busy} placeholder="Enter Password" autoComplete="current-password" aria-label="Password" autoFocus />
+          <button type="submit" disabled={busy || !pw.trim()} aria-label="Unlock" data-on={pw.trim() ? '' : undefined}><RiArrowRightLine size={16} aria-hidden /></button>
+        </form>
+        <div role="status" aria-live="polite" className="yd-msg">{err || setupMsg || label}</div>
+        <div className="yd-acts">
+          {touch && <button type="button" onClick={useTouchId} disabled={busy} aria-label="Unlock with Touch ID" className={`yd-finger${mode === 'touch' ? ' yd-ring' : ''}`}><RiFingerprintLine size={24} aria-hidden /></button>}
+          <button type="button" onClick={() => setHint((h) => !h)} className="yd-hint">{hint ? 'Hide hint' : 'Password hint'}</button>
+        </div>
+        {hint && <p className="yd-hintcard yd-pop">Your most favourite persona, and what you’d love to call her.</p>}
+      </div>
+    </div>
+  </div>
 }
 
 const dimCols = (first: string, show?: (r: DimRow) => ReactNode): Col<DimRow>[] => [
@@ -121,7 +140,7 @@ export default function App() {
   const p = { cur, all, sm, pm, now, set, f, open: setOpen }
   return <div className="adm"><Wall /><GlobalTip />
     <aside className="adm-side">
-      <div className="adm-me"><Dp /><div><b>{NAME}</b><span>Case study reader stats</span></div></div>
+      <div className="adm-me"><Dp /><div><b>{NAME}</b><span>TinyPal Kids case study</span></div></div>
       <nav aria-label="Dashboard sections">{TABS.map(([k, l, , Ic]) => <button key={k} type="button" aria-current={tab === k ? 'page' : undefined} onClick={() => { setTab(k); scrollTo({ top: 0 }) }}><Ic size={17} />{l}</button>)}</nav>
       <div className="adm-side-b">
         <div className="adm-live" data-tip="Sessions with a signal in the last 5 minutes"><i data-on={live.length > 0 || undefined} />{live.length} reading now</div>
