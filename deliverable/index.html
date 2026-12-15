@@ -12,135 +12,149 @@ body{font-family:var(--font);font-weight:500;color:var(--ink);background:#FBF9FE
 a{color:var(--link)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 32px}
 nav{position:sticky;top:0;z-index:10;background:rgba(251,249,254,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--lilac-200)}
-nav .wrap{display:flex;align-items:center;gap:22px;height:56px;overflow-x:auto;white-space:nowrap}
-nav b{font:800 14px var(--font);margin-right:8px}
-nav a{font:700 12.5px var(--font);color:var(--ink-5);text-decoration:none}
+nav .wrap{display:flex;align-items:center;gap:24px;height:56px;overflow-x:auto;white-space:nowrap}
+nav b{font:600 14px var(--font);margin-right:8px}
+nav a{font:600 13px var(--font);color:var(--ink-5);text-decoration:none}
 nav a:hover{color:var(--link)}
 
 /* hero */
-.hero{background:radial-gradient(80% 80% at 85% 10%,#17406A 0%,rgba(23,64,106,0) 60%),var(--night);color:#fff;padding:72px 0 64px;overflow:hidden}
+.hero{background:var(--night);color:#fff;padding:72px 0 64px;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.tag{display:inline-flex;gap:8px;align-items:center;font:700 11px/1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--moon-2);background:rgba(191,216,228,.12);border:1px solid rgba(191,216,228,.25);border-radius:20px;padding:7px 12px}
-.hero h1{font:800 46px/1.06 var(--font);letter-spacing:-.03em;margin:18px 0 16px}
-.hero p.lede{font:500 17px/1.6 var(--font);color:rgba(255,255,255,.78);max-width:560px}
-.hero .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px;max-width:560px}
-.hero .kpi{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px}
-.hero .kpi b{display:block;font:800 22px/1.1 var(--font)}
+.tag{display:inline-flex;gap:8px;align-items:center;font:600 11px/1 var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--moon-2);background:rgba(191,216,228,.12);border:1px solid rgba(191,216,228,.25);border-radius:20px;padding:8px 12px}
+.hero h1{font:600 46px/1.06 var(--font);letter-spacing:-.03em;margin:20px 0 16px}
+.hero p.lede{font:500 18px/1.6 var(--font);color:rgba(255,255,255,.78);max-width:560px}
+.hero .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px;max-width:560px}
+.hero .kpi{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px}
+.hero .kpi b{display:block;font:600 22px/1.1 var(--font)}
 .hero .kpi span{font:600 12px/1.4 var(--font);color:rgba(255,255,255,.65)}
 .frame{height:720px;border-radius:24px;overflow:hidden;position:relative}
 .frame iframe{border:0;width:100%;height:100%;background:transparent}
 .hero .frame{background:rgba(255,255,255,.04)}
-.hero .hint{font:600 12px var(--font);color:rgba(255,255,255,.55);text-align:center;margin-top:10px}
-.hero .cta-row{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;font:700 14px var(--font);padding:12px 18px;border-radius:24px;text-decoration:none}
+.hero .hint{font:600 12px var(--font);color:rgba(255,255,255,.55);text-align:center;margin-top:12px}
+.hero .cta-row{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 14px var(--font);padding:12px 20px;border-radius:24px;text-decoration:none}
 .btn.p{background:#fff;color:var(--night)}
 .btn.s{border:1px solid rgba(255,255,255,.25);color:#fff}
 
 /* sections */
 section.s{padding:76px 0 8px}
-.num{font:700 11px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--lilac-700)}
-h2{font:800 32px/1.15 var(--font);letter-spacing:-.025em;margin:10px 0 12px;max-width:760px}
+.num{font:600 11px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--lilac-700)}
+h2{font:600 32px/1.15 var(--font);letter-spacing:-.025em;margin:12px 0 12px;max-width:760px}
 .sub{font:500 16px/1.6 var(--font);color:var(--ink-5);max-width:720px}
-h3{font:700 17px/1.3 var(--font);letter-spacing:-.01em;margin-bottom:6px}
+h3{font:600 18px/1.3 var(--font);letter-spacing:-.01em;margin-bottom:6px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.card{background:#fff;border-radius:20px;padding:22px;box-shadow:0 4px 12px rgba(91,52,117,.05),0 22px 44px -22px rgba(91,52,117,.18)}
+.card{background:#fff;border-radius:20px;padding:24px;box-shadow:0 4px 12px rgba(32,26,40,.05),0 22px 44px -22px rgba(32,26,40,.18)}
 .card p,.card li{font:500 14px/1.6 var(--font);color:var(--ink-3)}
-.card ul{padding-left:18px;display:flex;flex-direction:column;gap:6px}
-.card .src{font:600 11.5px/1.4 var(--font);color:var(--ink-7);margin-top:10px}
-.stat b{display:block;font:800 34px/1 var(--font);letter-spacing:-.02em;color:var(--link);margin-bottom:8px}
+.card ul{padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.card .src{font:600 12px/1.4 var(--font);color:var(--ink-7);margin-top:12px}
+.stat b{display:block;font:600 34px/1 var(--font);letter-spacing:-.02em;color:var(--link);margin-bottom:8px}
 .stat.night b{color:var(--moon)}
-.quote{font:600 19px/1.5 var(--font);color:var(--ink);border-left:3px solid var(--lilac-300);padding:4px 0 4px 18px;margin-top:24px;max-width:760px}
+.quote{font:600 18px/1.5 var(--font);color:var(--ink);border-left:3px solid var(--lilac-300);padding:4px 0 4px 20px;margin-top:24px;max-width:760px}
 
 /* flow strip */
-.flow{display:flex;gap:6px;margin-top:26px;overflow-x:auto;padding-bottom:6px}
-.flow .st{flex:none;background:#fff;border-radius:14px;padding:12px 14px;min-width:120px;box-shadow:0 2px 8px rgba(91,52,117,.06)}
-.flow .st small{display:block;font:700 10px/1 var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-8);margin-bottom:6px}
-.flow .st b{font:700 13px/1.3 var(--font)}
-.flow .st span{display:block;font:500 11.5px/1.4 var(--font);color:var(--ink-5);margin-top:3px}
+.flow{display:flex;gap:6px;margin-top:28px;overflow-x:auto;padding-bottom:6px}
+.flow .st{flex:none;background:#fff;border-radius:14px;padding:12px 16px;min-width:120px;box-shadow:0 2px 8px rgba(32,26,40,.06)}
+.flow .st small{display:block;font:600 11px/1 var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-8);margin-bottom:6px}
+.flow .st b{font:600 13px/1.3 var(--font)}
+.flow .st span{display:block;font:500 12px/1.4 var(--font);color:var(--ink-5);margin-top:4px}
 .flow .st.me{background:var(--night);color:#fff}
 .flow .st.me small{color:var(--moon-2)} .flow .st.me span{color:rgba(255,255,255,.7)}
-.flow .ar{align-self:center;color:var(--ink-8);font-weight:800}
+.flow .ar{align-self:center;color:var(--ink-8);font-weight:600}
 
 /* table */
-table{width:100%;border-collapse:separate;border-spacing:0;margin-top:26px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(91,52,117,.07);font-size:13px}
-th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--lilac-200);vertical-align:top}
-th{font:700 11px/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-7);background:var(--lilac-100)}
-td b{font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0;margin-top:28px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(32,26,40,.07);font-size:13px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--lilac-200);vertical-align:top}
+th{font:600 11px/1.2 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-7);background:var(--lilac-100)}
+td b{font-weight:600}
 tr.us td{background:#F4F8FB}
 tr:last-child td{border-bottom:0}
-.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:26px;border-radius:18px}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:28px;border-radius:18px}
 .tbl table{margin-top:0;min-width:760px}
-.tag2{display:inline-block;font:700 10px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 6px;margin-right:4px;vertical-align:1px}.tag2.o{background:var(--green-bg);color:#3F7F5C}.tag2.h{background:#FFF3DC;color:#9A6A12}
-.yes{color:var(--green);font-weight:700}.no{color:#C0B4CC;font-weight:700}
+.tag2{display:inline-block;font:600 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 6px;margin-right:4px;vertical-align:1px}.tag2.o{background:var(--green-bg);color:#3F7F5C}.tag2.h{background:#FFF3DC;color:#9A6A12}
+.yes{color:var(--green);font-weight:600}.no{color:#C0B4CC;font-weight:600}
 
 /* positioning map */
-.map{position:relative;height:420px;background:#fff;border-radius:20px;box-shadow:0 2px 10px rgba(91,52,117,.07);margin-top:26px;overflow:hidden}
+.map{position:relative;height:420px;background:#fff;border-radius:20px;box-shadow:0 2px 10px rgba(32,26,40,.07);margin-top:28px;overflow:hidden}
 .map::before{content:"";position:absolute;left:50%;top:30px;bottom:30px;border-left:1px dashed var(--lilac-300)}
 .map::after{content:"";position:absolute;top:50%;left:30px;right:30px;border-top:1px dashed var(--lilac-300)}
-.map .ax{position:absolute;font:700 10.5px/1.2 var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-8)}
-.map .dot{position:absolute;transform:translate(-50%,-50%);font:700 12px/1.2 var(--font);background:var(--lilac-100);border:1px solid var(--lilac-300);border-radius:12px;padding:6px 10px;white-space:nowrap;z-index:1}
+.map .ax{position:absolute;font:600 11px/1.2 var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-8)}
+.map .dot{position:absolute;transform:translate(-50%,-50%);font:600 12px/1.2 var(--font);background:var(--lilac-100);border:1px solid var(--lilac-300);border-radius:12px;padding:6px 12px;white-space:nowrap;z-index:1}
 .map .dot.in{background:#FFF4EC;border-color:#F2C9A8}
-.h3x{font:700 22px/1.25 var(--font);letter-spacing:-.02em;margin:56px 0 6px;color:var(--ink-2)}
-.map .dot.me{background:var(--night);color:#fff;border-color:var(--night);box-shadow:0 12px 24px -10px rgba(10,31,56,.6);padding:9px 13px}
-.map .zone{position:absolute;right:30px;top:30px;width:calc(50% - 30px);height:calc(50% - 30px);background:linear-gradient(135deg,rgba(191,216,228,.0),rgba(191,216,228,.35));border-radius:0 14px 0 0}
+.h3x{font:600 22px/1.25 var(--font);letter-spacing:-.02em;margin:56px 0 6px;color:var(--ink-2)}
+.map .dot.me{background:var(--night);color:#fff;border-color:var(--night);box-shadow:0 12px 24px -10px rgba(10,31,56,.6);padding:8px 12px}
+.map .zone{position:absolute;right:30px;top:30px;width:calc(50% - 30px);height:calc(50% - 30px);background:rgba(191,216,228,.22);border-radius:0 14px 0 0}
 
 /* questions → answers */
-.qa{display:grid;grid-template-columns:1fr 30px 1.2fr;gap:0;margin-top:26px;background:#fff;border-radius:20px;box-shadow:0 2px 10px rgba(91,52,117,.07);overflow:hidden}
-.qa>div{padding:15px 18px;border-bottom:1px solid var(--lilac-200);font:500 14px/1.5 var(--font)}
-.qa .q{font-weight:700;color:var(--ink)}
+.qa{display:grid;grid-template-columns:1fr 30px 1.2fr;gap:0;margin-top:28px;background:#fff;border-radius:20px;box-shadow:0 2px 10px rgba(32,26,40,.07);overflow:hidden}
+.qa>div{padding:16px 20px;border-bottom:1px solid var(--lilac-200);font:500 14px/1.5 var(--font)}
+.qa .q{font-weight:600;color:var(--ink)}
 .qa .ar{color:var(--ink-8);display:grid;place-items:center;padding:0}
 .qa .a{color:var(--ink-3)}
 .qa .a b{color:var(--link)}
 
 /* anatomy */
-.anat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;align-items:start}
+.anat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px;align-items:start}
 .anat .frame{height:700px;background:#EEE9F5}
-.notes{display:flex;flex-direction:column;gap:12px;margin-top:26px}
-.note{display:grid;grid-template-columns:34px 1fr;gap:14px;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 2px 8px rgba(91,52,117,.06)}
-.note .n{width:30px;height:30px;border-radius:50%;background:var(--night);color:#fff;display:grid;place-items:center;font:800 13px var(--font)}
-.note b{font:700 15px/1.35 var(--font);display:block;margin-bottom:3px}
-.note p{font:500 13.5px/1.6 var(--font);color:var(--ink-3)}
+.notes{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.note{display:grid;grid-template-columns:34px 1fr;gap:16px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 2px 8px rgba(32,26,40,.06)}
+.note .n{width:30px;height:30px;border-radius:50%;background:var(--night);color:#fff;display:grid;place-items:center;font:600 13px var(--font)}
+.note b{font:600 15px/1.35 var(--font);display:block;margin-bottom:4px}
+.note p{font:500 14px/1.6 var(--font);color:var(--ink-3)}
 .note .why{font:600 12px/1.5 var(--font);color:var(--lilac-700);margin-top:6px}
 
 /* principle chips */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.chips span{font:700 11.5px var(--font);background:var(--lilac-200);color:var(--link);border-radius:10px;padding:6px 10px}
+.chips span{font:600 12px var(--font);background:var(--lilac-200);color:var(--link);border-radius:10px;padding:6px 12px}
 
 /* new flow */
-.nflow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:26px}
-.nflow .st{background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 8px rgba(91,52,117,.06);position:relative}
-.nflow .st small{font:700 10px/1 var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--moon)}
-.nflow .st b{display:block;font:700 14px/1.3 var(--font);margin:8px 0 6px}
-.nflow .st p{font:500 12.5px/1.5 var(--font);color:var(--ink-5)}
+.nflow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:28px}
+.nflow .st{background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 8px rgba(32,26,40,.06);position:relative}
+.nflow .st small{font:600 11px/1 var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--moon)}
+.nflow .st b{display:block;font:600 14px/1.3 var(--font);margin:8px 0 6px}
+.nflow .st p{font:500 13px/1.5 var(--font);color:var(--ink-5)}
 .nflow .st.k{background:var(--night);color:#fff}
 .nflow .st.k p{color:rgba(255,255,255,.72)} .nflow .st.k small{color:var(--moon-2)}
 
-.issues{display:flex;flex-direction:column;gap:10px;margin-top:26px}
-.issue{display:grid;grid-template-columns:90px 1fr;gap:14px;background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 2px 8px rgba(91,52,117,.06)}
-.issue .sev{font:700 10.5px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;border-radius:8px;padding:6px 8px;align-self:start;text-align:center}
+.issues{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.issue{display:grid;grid-template-columns:90px 1fr;gap:16px;background:#fff;border-radius:14px;padding:16px 16px;box-shadow:0 2px 8px rgba(32,26,40,.06)}
+.issue .sev{font:600 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;border-radius:8px;padding:6px 8px;align-self:start;text-align:center}
 .sev.h{background:#FCE9E3;color:#B25541}.sev.m{background:#FFF3DC;color:#9A6A12}.sev.l{background:var(--lilac-200);color:var(--lilac-700)}
-.issue b{font:700 14px/1.4 var(--font)}
+.issue b{font:600 14px/1.4 var(--font)}
 .issue p{font:500 13px/1.55 var(--font);color:var(--ink-5)}
 
-.more-link{display:inline-flex;margin-top:18px;font:700 13.5px var(--font);color:var(--link);text-decoration:none;padding:9px 14px;border:1.4px solid var(--lilac-300);border-radius:16px;background:#fff}.more-link:hover{background:var(--lilac-100)}details.more{margin-top:22px}.note details.more{margin-top:10px}.spec{margin:12px 0 0 18px;display:flex;flex-direction:column;gap:6px}.spec li{font:500 13px/1.55 var(--font);color:var(--ink-3)}.spec li b{display:inline;font:700 13px/1.55 var(--font);margin:0}details.more summary{cursor:pointer;font:700 14px var(--font);color:var(--link);list-style:none;display:inline-flex;gap:6px;align-items:center;padding:10px 14px;border:1.4px solid var(--lilac-300);border-radius:16px;background:#fff}details.more summary::after{content:"▾";font-size:11px}details.more[open] summary::after{content:"▴"}
-.sources{margin-top:26px;columns:2;column-gap:32px}
-.sources li{font:500 12.5px/1.6 var(--font);color:var(--ink-5);margin-bottom:6px;break-inside:avoid;list-style:none}
+.more-link{display:inline-flex;margin-top:20px;font:600 14px var(--font);color:var(--link);text-decoration:none;padding:8px 16px;border:1.4px solid var(--lilac-300);border-radius:16px;background:#fff}.more-link:hover{background:var(--lilac-100)}details.more{margin-top:24px}.note details.more{margin-top:12px}.spec{margin:12px 0 0 20px;display:flex;flex-direction:column;gap:6px}.spec li{font:500 13px/1.55 var(--font);color:var(--ink-3)}.spec li b{display:inline;font:600 13px/1.55 var(--font);margin:0}details.more summary{cursor:pointer;font:600 14px var(--font);color:var(--link);list-style:none;display:inline-flex;gap:6px;align-items:center;padding:12px 16px;border:1.4px solid var(--lilac-300);border-radius:16px;background:#fff}details.more summary::after{content:"▾";font-size:11px}details.more[open] summary::after{content:"▴"}
+.sources{margin-top:28px;columns:2;column-gap:32px}
+.sources li{font:500 13px/1.6 var(--font);color:var(--ink-5);margin-bottom:6px;break-inside:avoid;list-style:none}
 footer{padding:60px 0 80px;color:var(--ink-7);font:500 13px var(--font)}
-.maplist{display:none;margin:20px 0 0;flex-direction:column;gap:8px}.maplist-h{margin:0 0 4px;font:500 13px/1.5 var(--font);color:var(--ink-5)}.maplist-h b{display:block;font:700 15px/1.3 var(--font);color:var(--ink);margin-bottom:2px}.maplist .mi{background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 2px 8px rgba(91,52,117,.06)}.maplist .mi b{display:block;font:700 14px/1.3 var(--font)}.maplist .mi span{display:block;font:500 12.5px/1.45 var(--font);color:var(--ink-5)}.maplist .mi i{font-style:normal;font-weight:700}.maplist .mi.me{background:var(--night);color:#fff}.maplist .mi.me span{color:rgba(255,255,255,.8)}
-@media (max-width:860px){.map{display:none}.maplist{display:flex}.wrap{padding:0 18px}.hero .wrap,.grid2,.grid3,.anat,.nflow{grid-template-columns:1fr}.hero h1{font-size:34px}.hero .kpis{grid-template-columns:1fr}.frame{height:640px}.anat .frame{height:620px}.map{height:480px}.map .dot{font-size:10.5px;padding:4px 7px}h2{font-size:26px}.sources{columns:1}.qa{grid-template-columns:1fr}.qa .ar{display:none}}
+.maplist{display:none;margin:20px 0 0;flex-direction:column;gap:8px}.maplist-h{margin:0 0 4px;font:500 13px/1.5 var(--font);color:var(--ink-5)}.maplist-h b{display:block;font:600 15px/1.3 var(--font);color:var(--ink);margin-bottom:2px}.maplist .mi{background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 2px 8px rgba(32,26,40,.06)}.maplist .mi b{display:block;font:600 14px/1.3 var(--font)}.maplist .mi span{display:block;font:500 13px/1.45 var(--font);color:var(--ink-5)}.maplist .mi i{font-style:normal;font-weight:600}.maplist .mi.me{background:var(--night);color:#fff}.maplist .mi.me span{color:rgba(255,255,255,.8)}
+@media (max-width:860px){.map{display:none}.maplist{display:flex}.wrap{padding:0 20px}.hero .wrap,.grid2,.grid3,.anat,.nflow{grid-template-columns:1fr}.hero h1{font-size:34px}.hero .kpis{grid-template-columns:1fr}.frame{height:640px}.anat .frame{height:620px}.map{height:480px}.map .dot{font-size:11px;padding:4px 8px}h2{font-size:26px}.sources{columns:1}.qa{grid-template-columns:1fr}.qa .ar{display:none}}
+
+/* unslop pass (polish mode): sentence-case labels, neutral shadows */
+.tag,.num,.flow .st small,th,.tag2,.map .ax,.nflow .st small,.issue .sev{text-transform:none!important;letter-spacing:.01em!important}
+.num{font-size:13px!important}
+.flow .st small,.nflow .st small,.map .ax,.tag2,.issue .sev{font-size:12px!important}
+th{font-size:13px!important}
+
+/* unslop: keyboard focus and figures */
+:focus-visible{outline:2px solid #5B3475;outline-offset:2px;border-radius:6px}
+table,.card,.st,.price,.tbl{font-variant-numeric:tabular-nums}
+
+/* Icons: Hugeicons free, stroke rounded (hugeicons.com), 1.5px stroke at every size */
+.hi{display:inline-block;flex:none;vertical-align:-.15em}
+.hi *{vector-effect:non-scaling-stroke}
 </style>
 </head>
 <body>
 
-<nav><div class="wrap"><b>TinyPal Kids · Paywall</b><a href="#brief">Brief</a><a href="#questions">Parent questions</a><a href="#screen">The screen</a><a href="#pricing">Pricing</a><a href="#measure">Metrics</a><a href="#research">Research</a><a href="#competition">Competition</a><a href="#intro">Introducing Kids</a><a href="#issues">Flow notes</a><a href="appendix.html">Appendix</a></div></nav>
+<nav><div class="wrap"><b>TinyPal Kids · Paywall</b><a href="#brief">Brief</a><a href="#research">Research</a><a href="#competition">Competition</a><a href="#questions">Parent questions</a><a href="#screen">The screen</a><a href="#pricing">Pricing</a><a href="#measure">Metrics</a><a href="#intro">Introducing Kids</a><a href="#issues">Flow notes</a><a href="appendix.html">Appendix</a></div></nav>
 
 <header class="hero">
   <div class="wrap">
     <div>
       <span class="tag">Design assignment · TinyPal Kids</span>
-      <h1>Sell Jiyu’s bedtime,<br>not a feature.</h1>
-      <p class="lede">A paywall for “Jiyu’s bedtime partner”, the first child-facing product in a parent app. It shows the parent what Jiyu’s evening will look like, links it to what they told us in onboarding, and answers the bedtime-screen worry with a proposed split, labelled as such: a 3-minute debate after dinner, then an audio-only story in bed. The add-on goes into the cart; its 7-day free trial starts at checkout, when the parent pays for their plan.</p>
+      <h1>Sell Jiyu’s bedtime,<br>not a feature</h1>
+      <p class="lede">A paywall for “Jiyu’s bedtime partner”, the first child-facing product in a parent app. It shows the parent what Jiyu’s evening will look like, links it to what they told us in onboarding, and answers the bedtime-screen worry with the product itself: a 3-minute debate after dinner, then an audio-only story in bed. The add-on goes into the cart; its 7-day free trial starts at checkout, when the parent pays for their plan.</p>
       <div class="kpis">
         <div class="kpi"><b>1 screen</b><span>Opens from “More ›” on Jiyu’s team</span></div>
         <div class="kpi"><b>6 questions</b><span>a parent needs answered before saying yes</span></div>
@@ -158,126 +172,53 @@ footer{padding:60px 0 80px;color:var(--ink-7);font:500 13px var(--font)}
 <!-- 01 -->
 <section class="s" id="brief"><div class="wrap">
   <div class="num">01 · Understanding the brief</div>
-  <h2>One screen, at a very specific moment.</h2>
+  <h2>One screen, at a very specific moment</h2>
   <p class="sub">The parent has finished onboarding, picked TinyPal Family Annual ($79.99) and is on “Jiyu’s team”, choosing add-ons. They tap <b>More ›</b> on “Jiyu’s bedtime partner”. That tap does nothing today (<code>coMore: () => {}</code> in the prototype source). This is the screen that fills that gap.</p>
   <div class="flow">
-    <div class="st"><small>A</small><b>Welcome</b><span>Tinu says hi</span></div><span class="ar">›</span>
-    <div class="st"><small>B</small><b>Child profile</b><span>Jiyu · boy · 5</span></div><span class="ar">›</span>
-    <div class="st"><small>C–D</small><b>Goal</b><span>Sleep on time</span></div><span class="ar">›</span>
-    <div class="st"><small>E–F</small><b>3 questions</b><span>Stalls · won’t stay in bed · overtired</span></div><span class="ar">›</span>
-    <div class="st"><small>G–H</small><b>Plan built</b><span>Experts · “Your plan is ready”</span></div><span class="ar">›</span>
-    <div class="st"><small>Paywall</small><b>Jiyu’s team</b><span>Annual $79.99 + add-ons</span></div><span class="ar">›</span>
+    <div class="st"><small>A</small><b>Welcome</b><span>Tinu says hi</span></div><span class="ar"><svg class="hi" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 6s6 4.419 6 6s-6 6-6 6"/></svg></span>
+    <div class="st"><small>B</small><b>Child profile</b><span>Jiyu · boy · 5</span></div><span class="ar"><svg class="hi" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 6s6 4.419 6 6s-6 6-6 6"/></svg></span>
+    <div class="st"><small>C–D</small><b>Goal</b><span>Sleep on time</span></div><span class="ar"><svg class="hi" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 6s6 4.419 6 6s-6 6-6 6"/></svg></span>
+    <div class="st"><small>E–F</small><b>3 questions</b><span>Stalls · won’t stay in bed · overtired</span></div><span class="ar"><svg class="hi" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 6s6 4.419 6 6s-6 6-6 6"/></svg></span>
+    <div class="st"><small>G–H</small><b>Plan built</b><span>Experts · “Your plan is ready”</span></div><span class="ar"><svg class="hi" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 6s6 4.419 6 6s-6 6-6 6"/></svg></span>
+    <div class="st"><small>Paywall</small><b>Jiyu’s team</b><span>Annual $79.99 + add-ons</span></div><span class="ar"><svg class="hi" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-01"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 6s6 4.419 6 6s-6 6-6 6"/></svg></span>
     <div class="st me"><small>This screen</small><b>Bedtime partner</b><span>Paywall for TinyPal Kids</span></div>
   </div>
   <div class="grid3">
     <div class="card"><h3>What’s being sold</h3><p>A nightly child session: a short <b>debate</b> on the parent’s concern, then a <b>bedtime story</b> about the child, hosted by Tinu. Debates follow the concern: the brief’s respect examples are “Shout it out vs Stay calm”; for Jiyu’s sleep goal it’s “Lights out now vs One more show”.</p></div>
-    <div class="card"><h3>Where the parent’s head is</h3><p>They just agreed to $79.99 and are offered more. They’ve never seen TinyPal Kids, and the row doesn’t say it’s for their <i>child</i>.</p></div>
+    <div class="card"><h3>Where the parent’s head is</h3><p>They just agreed to $79.99 and are offered more. They’ve never seen TinyPal Kids, and the row doesn’t say it’s for their child.</p></div>
     <div class="card"><h3>What “done” means</h3><p>The add-on is <b>added to the cart</b>. Payment happens on “Continue” back on Jiyu’s team, so the screen returns the parent there with an honest total.</p></div>
   </div>
 </div></section>
 
 <!-- 02 -->
-<section class="s" id="questions"><div class="wrap">
-  <div class="num">02 · Framing</div>
-  <h2>Six questions in the parent’s head. Each one gets a section.</h2>
-  <p class="sub">A paywall for something new fails when the parent can’t picture it. These are the questions a parent of a 5-year-old asks, in order; the screen answers them.</p>
-  <div class="qa">
-    <div class="q">What is this?</div><div class="ar">→</div><div class="a"><b>Hero</b>: the real underwater world with Tinu (pausable), three lines on the evening, and a 13-sec “Hear Tinu say hi” clip.</div>
-    <div class="q">Is it for me or for my child?</div><div class="ar">→</div><div class="a"><b>Hero line + “For you / For Jiyu”</b>: “You told me Jiyu stalls at bedtime… Tinu helps from his side”, and the price rows split the plan (for you) from the add-on (for Jiyu). Same goal, two sides.</div>
-    <div class="q">What will actually happen tonight?</div><div class="ar">→</div><div class="a"><b>Tonight, with Tinu</b>: a 3-min debate and a 7-min story, proposed as after dinner (on screen) and in bed (audio only), with a one-sitting option. Real frames, tap to watch.</div>
-    <div class="q">What do I get out of it?</div><div class="ar">→</div><div class="a"><b>Next morning, for you</b>: Jiyu’s own words from last night only. Tagged “Example”; no cross-night patterns.</div>
-    <div class="q">Won’t a screen at bedtime make sleep worse? Is it safe?</div><div class="ar">→</div><div class="a"><b>Safe for a 5-year-old</b>: four safety tiles, placed before the price, with the full kid-mode policy one tap away, TinyPal’s expert panel, and the bedtime-screen FAQ.</div>
-    <div class="q">Is it worth more money?</div><div class="ar">→</div><div class="a"><b>What you pay</b>: the plan is charged at checkout and the add-on’s 7-day trial starts then, a day-5 reminder, a day-8 charge, and the full yearly price above the button at all times.</div>
-  </div>
-</div></section>
-
-<!-- 03 -->
-<section class="s" id="screen"><div class="wrap">
-  <div class="num">03 · The screen</div>
-  <h2>Annotated, top to bottom.</h2>
-  <p class="sub">A full-height sheet over Jiyu’s team, so the parent never loses their cart. A hero that answers “what is it, and who is it for?”, then tonight, next morning, safety, and what you pay when, in that order. The night-ocean hero marks “this is Jiyu’s world”; everything below uses TinyPal’s existing lilac system, tokens and components.</p>
-  <div class="anat">
-    <div class="frame"><iframe src="prototype.html?embed&scroll=0" title="Paywall top"></iframe></div>
-    <div class="frame"><iframe src="prototype.html?embed&scroll=560" title="Paywall middle"></iframe></div>
-    <div class="frame"><iframe src="prototype.html?embed&scroll=1020" title="Paywall: safety and price"></iframe></div>
-  </div>
-  <div class="notes">
-    <div class="note"><span class="n">1</span><div><b>Hero: Jiyu’s world, his parent’s words, sound one tap away</b><p>The real intro loop (pausable, still under reduced motion) and a “New · TinyPal Kids” tag. Then, in Tinu’s voice, the parent’s own onboarding answers: “You told me Jiyu stalls at bedtime and won’t stay in bed. Tinu helps from his side, every night.” Three lines say what that means: a 3-minute debate on his goal after dinner, a story starring Jiyu, audio only in bed, and his own words for the parent next morning. “Hear Tinu say hi” plays Tinu’s real voice, and the price and button sit in a sticky footer from the first second.</p><p class="why">“What is this?” and “who is it for?” are both answered before the first scroll. A parent believes a 13-second clip faster than three bullet points.</p></div></div>
-    <div class="note"><span class="n">2</span><div><b>Tonight, with Tinu: 3 minutes on screen, 7 minutes audio only (tagged “Proposed format”)</b><p>After dinner, a tiny debate on their goal (“Lights out now” vs “One more show”) at a time the parent sets, an hour or more before sleep. In bed, the screen goes dark, Tinu tells a story starring Jiyu, and he picks what happens next out loud. Real frames from the attachments; tap one to watch.</p><p class="why">The brief says debate and story come “in the same session”. I kept it one session, one card, but in two parts, because my first draft put 10 minutes of screen at bedtime while claiming to answer the screen worry. Because this changes the product, not just the paywall, the card is tagged “Proposed format” and a line under it offers the brief’s version: “Prefer one sitting? The debate runs first, then the screen turns off for the story.” Split vs one sitting is experiment A6.</p></div></div>
-    <div class="note"><span class="n">3</span><div><b>Next morning, for you</b><p>Jiyu’s own words from last night, tagged “Example”, with the line “From last night only. Tinu never compares nights or builds a profile of Jiyu.” My first draft added “one pattern across 3 nights”; I removed it, because comparing a child’s words across nights is behavioural monitoring, which DPDP section 9(3) restricts.</p><p class="why">The part no story app offers, and it links the child’s product back to the parent’s. One night of play isn’t evidence, so the copy never diagnoses.</p></div></div>
-    <div class="note"><span class="n">4</span><div><b>Safe for a 5-year-old (tagged “Proposed policy”), before the price</b><p>Four tiles a parent can scan: <i>You stay in charge</i> (nothing starts without your OK, in a separate consent step for Kids); <i>Mic only when asked</i> (a chime opens it for a few seconds, never listening in between); <i>Audio isn’t kept</i> (no ads, no AI training, no profile); <i>People, not AI</i> (anything worrying goes to a trained person). Under them: Tinu says it’s AI and is filtered for age 5, and a line naming TinyPal’s expert panel without claiming they reviewed this product. The full kid-mode policy is one tap away. Choosing the story out loud is the magic of the product, so I kept it and bounded the mic instead of removing it.</p>
-      <a class="more-link" href="appendix.html#safety">Child-safety spec (proposed) → appendix</a>
-      <p class="why">An AI talking to a 5-year-old at night must answer safety before price, so this block comes first. It’s labelled “Proposed” because it needs legal and engineering sign-off, and must match the app’s real data practices, before it appears in a live paywall.</p></div></div>
-    <div class="note"><span class="n">5</span><div><b>What you pay: For you, For Jiyu, then Today → Day 5 → Day 8</b><p>Two rows: “For you · TinyPal Family Annual, $79.99/year · In your plan” and “For Jiyu · Bedtime partner, 7 days free, then $69.99/year · $0 today”. Then the timeline: <i>Today</i>, Jiyu’s 7-day free trial starts at checkout, alongside the plan ($0); <i>Day 5</i>, Tinu reminds you by notification and an in-app card ($0); <i>Day 8</i>, the first yearly charge ($69.99), cancel before and pay nothing. Always above the button: “7 days free, then $69.99/year (about $1.35/week)”.</p><p class="why">“For you / For Jiyu” makes the add-on the second half of a plan they already accepted: same goal, two sides. My first draft led with “+$1.35/wk” and said “Try 7 nights free” on a button that only adds to a cart. Seven calendar days, as store trials work. No countdowns or fake discounts.</p></div></div>
-    <div class="note"><span class="n">6</span><div><b>Back to Jiyu’s team, then a real checkout step</b><p>The chip flips to “Added” and the paywall button becomes a disabled “Added” state. “Today” stays at the plan price, “+ 7-day trial”. “Continue” opens a simulated store sheet: the plan at its price, the bedtime partner at $0 today, “then $69.99/year from day 8”. Only after “Confirm and pay” does the app say the trial has started.</p><p class="why">Cart and checkout are separate states, so the copy is too. Today’s total never jumps after a yes, which protects the main plan.</p></div></div>
-  </div>
-<div class="chips"><span>Show, don’t tell</span><span>Personalisation</span><span>Same goal, two sides</span><span>Answer the objection</span><span>Annual price first</span><span>Risk reversal</span><span>Screen off for the story</span><span>AI safety up front</span><span>Honest trial timeline</span><span>No dark patterns</span><span>Built on TinyPal’s design system</span></div>
-</div></section>
-
-<!-- 04 -->
-<section class="s" id="pricing"><div class="wrap">
-  <div class="num">04 · Pricing recommendation</div>
-  <h2>Keep the brief’s US price. Price India from what’s live.</h2>
-  <p class="sub"><b>₹2,499 / $42.99</b> is TinyPal’s live annual plan. <b>$79.99 Family Annual</b> and the <b>$69.99</b> add-on come from the brief and have no India price, so the prototype’s India mode uses the live ₹2,499 plan plus my proposed add-on price, rather than an invented Family price.</p>
-  <div class="grid3">
-    <div class="card"><h3>Make the add-on a trial</h3><p>TinyPal and Moshi already offer 7 days free. A trial makes an unseen product easier to try and leaves today’s total, and main-plan conversion, untouched. It’s its own yearly subscription in the same checkout.</p></div>
-    <div class="card"><h3>India: ₹999/yr</h3><p>Indian anchors: Story Duniya ₹899, Moshi ₹1,999, TinyPal ₹2,499. At ₹999 the add-on is <b>40% of TinyPal’s plan</b>, half of Moshi, and stays under the ₹1,000 mark. Shown as “₹999/year, about ₹19/week, under ₹3 a night”, annual first. Test ₹999 vs ₹1,299.</p></div>
-    <div class="card"><h3>US: test $69.99 vs $49.99</h3><p>$69.99 is 87% of the brief’s $79.99 plan, above Moshi ($49.99) and at the top of AI story apps ($39.99–69.99). Keep it as control and test $49.99 for attach rate × revenue. A sibling discount (each extra child +50%) fits the “Family” plan.</p></div>
-  </div>
-</div></section>
-
-<!-- 05 -->
-<section class="s" id="measure"><div class="wrap">
-  <div class="num">05 · How we’d know it works</div>
-  <h2>Metrics and the first experiments.</h2>
-  <div class="grid2">
-    <div class="card"><h3>Metrics</h3><ul>
-      <li><b>Funnel:</b> More › tap → add to cart → checkout completed with add-on → trial active.</li>
-      <li><b>Primary:</b> bedtime-partner attach rate at completed checkout.</li>
-      <li><b>Then:</b> trial → paid on day 8, and refunds.</li>
-      <li><b>Guardrail:</b> main-plan conversion on “Continue” must not drop.</li>
-      <li><b>Not measured:</b> anything about the child’s use. Child-mode telemetry is off at launch; <a href="appendix.html#safety">details in the appendix</a>.</li>
-    </ul></div>
-    <div class="card"><h3>Experiments, in order</h3><ul>
-      <li><b>A1</b> Trial vs no trial (biggest expected lift).</li>
-      <li><b>A2</b> Hero: Tinu video + “Hear Tinu” vs static image.</li>
-      <li><b>A3</b> India price: ₹999 vs ₹1,299; US $69.99 vs $49.99.</li>
-      <li><b>A4</b> Morning note above vs below “Tonight”.</li>
-      <li><b>A5</b> Jiyu’s team: bedtime partner moved up to second, right under “Tinu for Jiyu”, with “Matches your goal” (in my prototype) vs the original order (last).</li>
-      <li><b>A6</b> Proposed split (debate after dinner, story in bed) vs the brief’s one sitting.</li>
-    </ul></div>
-  </div>
-</div></section>
-
-<!-- 06 -->
 <section class="s" id="research"><div class="wrap">
-  <div class="num">06 · Research behind it</div>
-  <h2>Who pays, where they live, and what they fear about bedtime.</h2>
+  <div class="num">02 · Research</div>
+  <h2>Who pays, where they live, and what they fear about bedtime</h2>
   
   <div class="grid3">
     <div class="card stat"><b>India first</b><p>TinyPal is based in Hyderabad. Its testimonials all come from Indian cities, support runs on WhatsApp, and the US looks like the next market.</p><p class="src">tinypal.com · <a href="https://play.google.com/store/apps/details?id=com.tinypal.pr&hl=en_IN&gl=IN">Google Play India listing</a></p></div>
     <div class="card stat"><b>₹2,499 / $42.99</b><p>TinyPal’s live annual plan (checked 15 Dec 2026), with a <b>7-day free trial</b>. The brief’s $79.99 Family tier is a different, proposed plan.</p><p class="src"><a href="https://apps.apple.com/in/app/tinypal-parenting-companion/id6739141430">App Store India listing</a>, in-app purchases, 15 Dec 2026</p></div>
     
     <div class="card stat night"><b>52.3%</b><p>In a 2024 study of 600 children aged 6–12 in five Srinagar private schools, 52.3% used a screen within an hour of bedtime, and sleep disturbance rose with screen time. Indicative, not nationally representative.</p><p class="src"><a href="https://ijmpr.in/article/associations-between-digital-screen-exposure-and-sleep-disturbances-among-school-aged-children-a-cross-sectional-analytical-study-1870/">IJMPR, published 16 Jan 2026</a> (data collected Jan–Apr 2024)</p></div>
-    <div class="card stat night"><b>1 hour</b><p>The AAP advises no screens in the hour before bed, so “will a <i>bedtime app</i> make sleep worse?” is the objection to answer.</p><p class="src"><a href="https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx">AAP / HealthyChildren.org</a></p></div>
-    <div class="card stat"><b>~33%</b><p>median trial-to-paid on <b>annual</b> plans with 5–9-day trials, vs 24% for trials of 4 days or less. India &amp; Southeast Asia converts lowest. A 7-day trial is a sensible default; whether it lifts <i>this</i> add-on is test A1.</p><p class="src"><a href="https://www.revenuecat.com/blog/growth/free-trial-length">RevenueCat, trial length across 17,000+ apps</a> (Sept 2026), from <a href="https://www.revenuecat.com/state-of-subscription-apps">State of Subscription Apps 2026</a></p></div>
+    <div class="card stat night"><b>1 hour</b><p>The AAP advises no screens in the hour before bed, so “will a bedtime app make sleep worse?” is the objection to answer.</p><p class="src"><a href="https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx">AAP / HealthyChildren.org</a></p></div>
+    <div class="card stat"><b>~33%</b><p>median trial-to-paid on <b>annual</b> plans with 5–9-day trials, vs 24% for trials of 4 days or less. India &amp; Southeast Asia converts lowest. A 7-day trial is a sensible default; whether it lifts this add-on is test A1.</p><p class="src"><a href="https://www.revenuecat.com/blog/growth/free-trial-length">RevenueCat, trial length across 17,000+ apps</a> (Sept 2026), from <a href="https://www.revenuecat.com/state-of-subscription-apps">State of Subscription Apps 2026</a></p></div>
   </div>
   <p class="quote">Hypothesis to test with 5–8 parents: families trust the grandparent’s bedtime story and distrust the phone at bedtime. So the product should feel like the first, with the screen dark for the story.</p>
 </div></section>
 
-<!-- 07 -->
+<!-- 03 -->
 <section class="s" id="competition"><div class="wrap">
-  <div class="num">07 · Competitive analysis</div>
-  <h2>Most sell volume. Few tie a child’s goal to what the parent hears back.</h2>
+  <div class="num">03 · Competitive analysis</div>
+  <h2>Most sell volume. Few tie a child’s goal to what the parent hears back</h2>
   <p class="sub">A sample, not an exhaustive survey: I compared kids’ sleep apps, AI story apps and kids’ learning apps on what their paywalls promise and how they lower risk. Prices are from store listings and public paywall libraries.</p>
-  <a class="more-link" href="appendix.html#global">Global competitor comparison and map scoring → appendix</a>
+  <a class="more-link" href="appendix.html#global">Global competitor comparison and map scoring appendix <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.5 12H5m8 6s6-4.419 6-6s-6-6-6-6"/></svg></a>
 
   <div class="map">
     <div class="zone"></div>
-    <span class="ax" style="left:30px;bottom:10px">← Generic content</span>
-    <span class="ax" style="right:30px;bottom:10px">Personal to my child →</span>
-    <span class="ax" style="left:50%;top:8px;transform:translateX(-50%)">↑ Closes the loop with the parent</span>
-    <span class="ax" style="left:50%;bottom:10px;transform:translateX(-50%)">Child-only ↓</span>
+    <span class="ax" style="left:30px;bottom:10px"><svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-left-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5.5 12.002H19m-8 6s-6-4.419-6-6s6-6 6-6"/></svg> Generic content</span>
+    <span class="ax" style="right:30px;bottom:10px">Personal to my child <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.5 12H5m8 6s6-4.419 6-6s-6-6-6-6"/></svg></span>
+    <span class="ax" style="left:50%;top:8px;transform:translateX(-50%)"><svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-up-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 5.5V19m6-8s-4.419-6-6-6s-6 6-6 6"/></svg> Closes the loop with the parent</span>
+    <span class="ax" style="left:50%;bottom:10px;transform:translateX(-50%)">Child-only <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-down-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18.502v-13.5m6 8s-4.419 6-6 6s-6-6-6-6"/></svg></span>
     <span class="dot" style="left:22%;top:74%">Moshi Kids</span>
     <span class="dot" style="left:30%;top:64%">Calm / Headspace kids</span>
     <span class="dot" style="left:18%;top:84%">Yoto</span>
@@ -300,42 +241,106 @@ footer{padding:60px 0 80px;color:var(--ink-7);font:500 13px var(--font)}
   </div>
   
 
-  <p class="quote">Positioning: in the apps reviewed, competitors sell the child a story. TinyPal sells the parent a partner on <i>their</i> goal, plus the child’s own words.</p>
+  <p class="quote">Positioning: in the apps reviewed, competitors sell the child a story. TinyPal sells the parent a partner on their goal, plus the child’s own words.</p>
 
   <h3 class="h3x" id="india">India: where TinyPal’s users actually are</h3>
   <p class="sub">TinyPal is built in Hyderabad, its testimonials come from Indian cities, and on <a href="https://play.google.com/store/apps/details?id=com.tinypal.pr&hl=en_IN&gl=IN">Google Play India</a> it has 1K+ downloads and 78 reviews in the Parenting category. It’s an early, India-first product; market share needs install and revenue data to confirm. The closest Indian rival is Katha Room: screen-free audio stories in six Indian languages. Story apps here charge ₹315–₹899, and the biggest parenting apps are free.</p>
-    <a class="more-link" href="appendix.html#india">India data and Indian competitors → appendix</a>
+    <a class="more-link" href="appendix.html#india">India data and Indian competitors appendix <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.5 12H5m8 6s6-4.419 6-6s-6-6-6-6"/></svg></a>
   <p class="quote">So the India pitch is “your child’s bedtime, in your language, without the screen”. Hence the screen-off story, the ₹999 price, and Hindi and Telugu narration next.</p>
+</div></section>
+
+<!-- 04 -->
+<section class="s" id="questions"><div class="wrap">
+  <div class="num">04 · Framing</div>
+  <h2>Six questions in the parent’s head. Each one gets a section</h2>
+  <p class="sub">A paywall for something new fails when the parent can’t picture it. These are the questions a parent of a 5-year-old asks, in order; the screen answers them.</p>
+  <a class="more-link" href="appendix.html#questions">Six parent questions mapped to the screen appendix <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.5 12H5m8 6s6-4.419 6-6s-6-6-6-6"/></svg></a>
+</div></section>
+
+<!-- 05 -->
+<section class="s" id="screen"><div class="wrap">
+  <div class="num">05 · The screen</div>
+  <h2>Annotated, top to bottom</h2>
+  <p class="sub">A full-height sheet over Jiyu’s team, so the parent never loses their cart. A hero, then five short sections in the order a parent’s questions come: Made for Jiyu, Tonight with Tinu, Next morning for you, How the trial works, and Questions. Safety, help and legal links sit behind Support. The night-ocean hero marks “this is Jiyu’s world”; everything below uses TinyPal’s existing lilac system, tokens and components.</p>
+  <div class="anat">
+    <div class="frame"><iframe src="prototype.html?embed&scroll=0" title="Paywall top"></iframe></div>
+    <div class="frame"><iframe src="prototype.html?embed&scroll=830" title="Paywall middle: Tonight and Next morning"></iframe></div>
+    <div class="frame"><iframe src="prototype.html?embed&scroll=1566" title="Paywall bottom: trial and questions"></iframe></div>
+  </div>
+  <div class="notes">
+    <div class="note"><span class="n">1</span><div><b>Hero: Jiyu’s world, moving, with sound one tap away</b><p>A taller hero (340pt) gives the real intro loop room. A soft dark fade at the top keeps the back arrow and Support readable over the video. Under it, only the title and one line: “A tiny debate after dinner. A story in bed.” “Hear Tinu’s hello · 0:13” sits on the seam between the hero and the sheet: a navy glass pill with a slow white light running round its edge (it stays still under reduced motion). It plays Tinu’s real voice. Every section below has a centered heading, and the price and button stay pinned.</p><p class="why">A parent believes a 13-second clip faster than three bullet points.</p></div></div>
+    <div class="note"><span class="n">2</span><div><b>Made for Jiyu</b><p>Jiyu and Tinu side by side, then their own onboarding answer played back (“You said he stalls at bedtime and won’t stay in bed”). Three list rows in one glass card: 5 small wins already in your plan, time with Tinu every night, and “You stay in charge: nothing starts without your OK”. Every section heading on the paywall is centered with one plain line under it, so the parent can scan the whole thing in seconds.</p><p class="why">The add-on becomes the second half of a plan they already accepted, not a new purchase, and “who is this for?” is answered in the first scroll.</p></div></div>
+    <div class="note"><span class="n">3</span><div><b>Tonight with Tinu: 3 minutes on screen, 7 minutes audio only</b><p>Under the heading: “Jiyu answers out loud in both. Tap to preview”. Two preview cards side by side. “A tiny debate · After dinner” (3 min chip) and “His own story · In bed, no screen” (7 min chip). Each card plays a labelled sample: the debate is “Lights out now, or one more show?”, and in the story Jiyu picks what happens next out loud. The bedtime-screen worry is answered by the product itself, not by copy.</p><p class="why">The brief says debate and story come “in the same session”. I kept it one session, “Tonight with Tinu”, but in two parts, because my first draft put 10 minutes of screen at bedtime while claiming to answer the screen worry. If a family wants one sitting, the debate runs first and the screen turns off for the story; the default stays split, and that choice is worth testing.</p></div></div>
+    <div class="note"><span class="n">4</span><div><b>Next morning, for you</b><p>Tinu’s note, waiting when the parent wakes up: “Tinu · Last night with Jiyu”, then three ticked lines: he chose “Lights out now” in the debate, told Tinu why (“If I sleep now, tomorrow comes faster.”), and finished his story in bed. Marked “Example · from last night only, no profile kept”. It sits before the trial, so the parent sees their payoff before the terms, and they never have to ask for it. My first draft added “one pattern across 3 nights”; I removed it, because comparing a child’s words across nights is behavioural monitoring, which DPDP section 9(3) restricts.</p><p class="why">The part no story app offers, and it links the child’s product back to the parent’s. One night of play isn’t evidence, so the copy never diagnoses.</p></div></div>
+    <div class="note"><span class="n">5</span><div><b>Safety: one tap away, not a screen of scrolling</b><p>The safety policy (parent approval before every session, the mic opens only on cue, Tinu says it’s AI, voice recordings never stored) sits in Support as the first row, “How Tinu keeps Jiyu safe”, which opens the full policy in the appendix. The worry most parents actually have, “What if something worries Tinu?”, is answered in the FAQ: a trained person handles it, and you’re told. “You stay in charge” is also one of the three rows in “Made for Jiyu”.</p>
+      <a class="more-link" href="appendix.html#safety">Child-safety spec (proposed) appendix <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.5 12H5m8 6s6-4.419 6-6s-6-6-6-6"/></svg></a>
+      <p class="why">Four safety tiles added most of a screen to the scroll. Moving the detail behind Support keeps the paywall short while the promise stays visible. The policy stays marked “Proposed” until legal and engineering sign off.</p></div></div>
+    <div class="note"><span class="n">6</span><div><b>How the trial works: Today → Day 5 → Day 8</b><p>A three-step timeline: Today, Jiyu’s free trial starts; Day 5, we remind you before it ends; Day 8, $69.99 a year unless you cancel. Under it, a full-width strip with an info icon: “Cancel before day 8 and pay nothing”. The subtitle says “Nothing to pay for the add-on today”, because the plan itself is still paid. The button says “Start Jiyu’s free trial”, with no icon. Above it: “No charge for this add-on today” (the plan is still paid at checkout, so it never claims nothing is due). Below it: “7 days free, then $69.99/year”. Restore purchases, Terms, Privacy and WhatsApp or email help sit in a “Need a hand?” sheet behind a text-only Support button at the top right, so the buy bar stays to one decision. The paywall slides in from the right like a pushed page, so a back arrow on the left is the “not now”.</p><p class="why">My first draft led with “+$1.35/wk” and said “Try 7 nights free” on a button that only adds to a cart. ZUAI uses the same timeline and annual-first line, and its plan cards show the risk of not checking the maths (“R$167/mês” where R$16.66 is meant). No countdowns or fake discounts.</p></div></div>
+    <div class="note"><span class="n">7</span><div><b>Back to Jiyu’s team, then a real checkout step</b><p>The chip flips to “Added” and the paywall button becomes a disabled “Added” state. “Today” stays at the plan price, “+ 7-day trial”. “Continue” opens a simulated store sheet: the plan at its price, the bedtime partner at $0 today, “then $69.99/year from day 8”. Only after “Confirm and pay” does the app say the trial has started.</p><p class="why">Cart and checkout are separate states, so the copy is too. Today’s total never jumps after a yes, which protects the main plan.</p></div></div>
+  </div>
+<div class="chips"><span>Show, don’t tell</span><span>Personalisation</span><span>Same goal, two sides</span><span>Answer the objection</span><span>Annual price first</span><span>Risk reversal</span><span>Screen off for the story</span><span>AI safety one tap away</span><span>Honest trial timeline</span><span>No dark patterns</span><span>Built on TinyPal’s design system</span></div>
+</div></section>
+
+<!-- 06 -->
+<section class="s" id="pricing"><div class="wrap">
+  <div class="num">06 · Pricing recommendation</div>
+  <h2>Keep the brief’s US price. Price India from what’s live</h2>
+  <p class="sub"><b>₹2,499 / $42.99</b> is TinyPal’s live annual plan. <b>$79.99 Family Annual</b> and the <b>$69.99</b> add-on come from the brief and have no India price, so the prototype’s India mode uses the live ₹2,499 plan plus my proposed add-on price, rather than an invented Family price.</p>
+  <div class="grid3">
+    <div class="card"><h3>Make the add-on a trial</h3><p>TinyPal and Moshi already offer 7 days free. A trial makes an unseen product easier to try and leaves today’s total, and main-plan conversion, untouched. It’s its own yearly subscription in the same checkout.</p></div>
+    <div class="card"><h3>India: ₹999/yr</h3><p>Indian anchors: Story Duniya ₹899, Moshi ₹1,999, TinyPal ₹2,499. At ₹999 the add-on is <b>40% of TinyPal’s plan</b>, half of Moshi, and stays under the ₹1,000 mark. Shown as “₹999/year, about ₹19/week, under ₹3 a night”, annual first. Test ₹999 vs ₹1,299.</p></div>
+    <div class="card"><h3>US: test $69.99 vs $49.99</h3><p>$69.99 is 87% of the brief’s $79.99 plan, above Moshi ($49.99) and at the top of AI story apps ($39.99–69.99). Keep it as control and test $49.99 for attach rate × revenue. A sibling discount (each extra child +50%) fits the “Family” plan.</p></div>
+  </div>
+</div></section>
+
+<!-- 07 -->
+<section class="s" id="measure"><div class="wrap">
+  <div class="num">07 · How we’d know it works</div>
+  <h2>Metrics and the first experiments</h2>
+  <div class="grid2">
+    <div class="card"><h3>Metrics, by type of data</h3><ul>
+      <li><b>Commercial (parent account):</b> More › tap → add to cart → checkout completed with add-on → trial active. Primary: bedtime-partner attach rate at completed checkout. Then trial → paid on day 8, refunds, and main-plan conversion on “Continue” (must not drop).</li>
+      <li><b>Child-mode telemetry (launch policy):</b> off. Do not log session completion, timestamps, screen-off events, repeat usage, per-family progress or child-content events to product analytics. No “nights completed” counter or behavioural cohort is calculated.</li>
+      <li><b>Parent feedback (optional):</b> ask once from the parent account, “Was this experience useful for your family?”. Store the response as parent feedback, not as a measure of the child’s behaviour or bedtime duration.</li>
+      <li><b>Safety (restricted operations):</b> safeguarding flags stay in the restricted case-management system. The product team does not receive a per-session rate, session denominator or case details. The safeguarding lead reviews case handling separately.</li>
+      <li><b>Launch gate:</b> any future child-use measurement requires a documented data-flow review, qualified legal approval and platform-policy review before collection is enabled. Aggregating an event after collection does not by itself make the collection permissible.</li>
+    </ul></div>
+    <div class="card"><h3>Experiments, in order</h3><ul>
+      <li><b>A1</b> Trial vs no trial (biggest expected lift).</li>
+      <li><b>A2</b> Hero: Tinu video + “Hear Tinu” vs static image.</li>
+      <li><b>A3</b> India price: ₹999 vs ₹1,299; US $69.99 vs $49.99.</li>
+      <li><b>A4</b> “Next morning” section before vs after the trial timeline.</li>
+      <li><b>A5</b> Jiyu’s team: bedtime partner first with “Matches your goal” (in my prototype) vs the original order.</li>
+    </ul></div>
+  </div>
 </div></section>
 
 <!-- 08 -->
 <section class="s" id="intro"><div class="wrap">
   <div class="num">08 · Optional: introducing TinyPal Kids to new parents</div>
-  <h2>Let Jiyu meet Tinu before the parent is asked to pay.</h2>
+  <h2>Let Jiyu meet Tinu before the parent is asked to pay</h2>
   <p class="sub">Right now TinyPal Kids appears as the last line in an add-on list, with a price, before the parent has seen any value. My proposal: plant the idea during onboarding, let the child try it on night one, and ask for money once the parent has proof, i.e. Jiyu’s own words the next morning.</p>
-  <div class="nflow">
-    <div class="st"><small>Onboarding · Q “bedtime”</small><b>Plant the idea</b><p>After “stalls at bedtime”, Tinu says: “I can also help from Jiyu’s side. More on that soon.” No price.</p></div>
-    <div class="st"><small>Plan ready</small><b>A gift for tonight</b><p>“Tonight’s session for Jiyu is on us.” Pick a bedtime (7:30 / 8 / 8:30). This works as a commitment device.</p></div>
-    <div class="st k"><small>Bedtime</small><b>Hand to Jiyu</b><p>After dinner, a handover screen with kid mode for the 3-min debate. Jiyu taps Talk to speak and Done to end each turn; the mic is visibly off between turns. In bed, the story plays with the screen off, and Jiyu picks what happens next out loud, in short chime-marked windows.</p></div>
-    <div class="st"><small>Next morning</small><b>Proof</b><p>A short recap of what Jiyu said last night. This is the most persuasive moment the product has.</p></div>
-    <div class="st"><small>After the first session</small><b>Ask, with this paywall</b><p>Same screen, with one parent-visible quote from the previous night’s note, if the parent has opened the note. No night counter, streak, repeated-use score or progress badge is shown.</p></div>
-  </div>
-  <a class="more-link" href="appendix.html#intro">More ideas: grandparents, home language, speaker-only → appendix</a>
+  <a class="more-link" href="appendix.html#intro">Introducing TinyPal Kids: 5-step flow and ideas appendix <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.5 12H5m8 6s6-4.419 6-6s-6-6-6-6"/></svg></a>
 </div></section>
 
 <!-- 09 -->
 <section class="s" id="issues"><div class="wrap">
   <div class="num">09 · Things I noticed in the current flow</div>
-  <h2>Fixes outside this screen.</h2>
+  <h2>Fixes outside this screen</h2>
   <div class="issues">
     <div class="issue"><span class="sev h">High</span><div><b>“More ›” on the bedtime row does nothing</b><p>Its handler is <code>coMore: () => {}</code>. This screen fills that gap.</p></div></div>
     <div class="issue"><span class="sev h">High</span><div><b>Onboarding calls Jiyu “she”</b><p>Pronouns should come from the child profile.</p></div></div>
     <div class="issue"><span class="sev m">Medium</span><div><b>Native billing needs engineering validation</b><p>My checkout is a simulation. On iOS the add-on needs its own subscription group and a separate confirmation, so a partial success is possible: plan confirmed, add-on cancelled. Then the plan starts and the bedtime row returns to “+ Add”.</p></div></div>
-    <div class="issue"><span class="sev m">Medium</span><div><b>A child mode needs its own data rules</b><p>India’s DPDP child-data rules (due 13 May 2027) and Google Play’s Families policy both apply. My policy is a proposal for legal review; <a href="appendix.html#safety">full spec in the appendix</a>.</p></div></div>
+    <div class="issue"><span class="sev m">Medium</span><div><b>A child mode needs its own data rules</b><p>Law: India’s DPDP child-data protections, scheduled to take effect on 13 May 2027, require verifiable parental consent and restrict tracking and behavioural monitoring; consent alone may not cover it. Store: a child mode puts the app under Google Play’s Families policy. My product policy (single-night notes, 24-hour deletion) is a proposal for legal review.</p></div></div>
   </div>
-  <a class="more-link" href="appendix.html#notes">Smaller flow notes → appendix</a>
+  <a class="more-link" href="appendix.html#notes">Smaller flow notes appendix <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.5 12H5m8 6s6-4.419 6-6s-6-6-6-6"/></svg></a>
 </div></section>
 
-<footer><div class="wrap">TinyPal Kids paywall · design assignment. Videos, mascot and design tokens come from the assignment attachments. The India add-on price, the morning note and the safety policy are proposals. Research labelled “hypothesis” still needs validating with parents. <a href="appendix.html#sources">All sources are listed in the appendix.</a></div></footer>
+<section class="s"><div class="wrap">
+  <div class="num">Sources</div>
+  <a class="more-link" href="appendix.html#sources">Sources appendix <svg class="hi" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false" data-icon="hugeicons:arrow-right-02"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.5 12H5m8 6s6-4.419 6-6s-6-6-6-6"/></svg></a>
+</div></section>
+
+<footer><div class="wrap">TinyPal Kids paywall · design assignment. Videos, mascot and design tokens come from the assignment attachments. The India add-on price, the morning note and the safety policy are proposals. Research labelled “hypothesis” still needs validating with parents.</div></footer>
 </body>
 </html>
