@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 
 export const fmt = (n: number) => n.toLocaleString('en-US')
-const RAMP = ['#e8f2ff', '#bcdaff', '#85bbff', '#4797ff', '#0073ff', '#0059c7']
+const RAMP = ['#EFEAF4', '#E6DCF0', '#C9B4DE', '#9A78BD', '#7A5AA0', '#593578']
 export const rampAt = (t: number) => RAMP[Math.max(0, Math.min(RAMP.length - 1, Math.floor(t * RAMP.length)))]
 
 /* one tooltip for the whole dashboard: any element with data-tip gets it */

@@ -80,3 +80,43 @@
 .adm-lock button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .adm-pill[data-bad] { animation: none; } }
 @media (max-width: 960px) { .adm { display: block; } .adm-side { display: none; } .adm-top { padding: 12px 16px 0; } .adm-body { padding: 14px 16px 40px; } .adm-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .adm-grid { grid-template-columns: minmax(0, 1fr); } .adm-panel[data-span="2"] { grid-column: auto; } .adm-mtabs { display: flex; gap: 2px; overflow-x: auto; width: 100%; scrollbar-width: none; padding-bottom: 8px; } .adm-mtabs button { padding: 6px 10px; white-space: nowrap; border-radius: 99px; color: var(--mute); font-size: 13px; } .adm-mtabs button[data-on] { background: var(--ink); color: #fff; } .adm-strip { grid-template-columns: 96px minmax(0, 1fr); } .adm-defs div { grid-template-columns: 1fr; gap: 2px; } .adm-fun li { grid-template-columns: 96px minmax(0, 1fr) 34px 36px; } }
+
+/* ==========================================================================
+   TinyPal skin: the same tokens as the paywall and case study.
+   Lilac ground, white cards, plum accent, Quicksand. The lock screen uses
+   the paywall hero's night sky.
+   ========================================================================== */
+:root {
+  --font-inter: "Quicksand", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --f-display: "Quicksand", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono-source: ui-monospace, "SF Mono", Menlo, monospace;
+  --bg: #FBF9FE; --card: #ffffff; --tint: #F5F1F9;
+  --ink: #3E3849; --ink-2: #535353; --mute: #6E6980; --faint: #948FA6;
+  --line: #EFEAF4; --line-2: #F5F1F9;
+  --blue: #593578; --blue-soft: #EFEAF4;
+  --green: #59A87C; --green-soft: #E7F6ED;
+  --red: #E4735C; --red-ink: #B25541; --red-soft: #FCE9E3;
+  --amber: #9A6A12; --amber-soft: #FFF3DC;
+  --sh-card: 0 2px 8px rgba(32, 26, 40, .06);
+  --sh-float: 0 2px 8px rgba(32, 26, 40, .06), 0 16px 32px -16px rgba(32, 26, 40, .18);
+}
+html, body { background: #FBF9FE; color: var(--ink); font-family: var(--font-inter); font-weight: 500; -webkit-font-smoothing: antialiased; }
+.adm-wall { background: #FBF9FE; }
+.adm-wall .bands { display: none; }
+.adm, .adm * { letter-spacing: normal !important; }
+.adm-me b, .adm-top h1, .adm-kpi strong, .adm-ph h3, .adm-ms span, .adm-dr h2, .adm-dr h3 { font-weight: 700; color: var(--ink); }
+.adm-kpi strong { color: #0A1F38; }
+
+/* Lock screen: Jiyu's bedtime sky */
+body:has(.adm-lock) .adm-wall { background: linear-gradient(180deg, #0A1F38 0%, #17406A 100%); }
+.adm-lock { color: #fff; }
+.adm-date { color: rgba(255, 255, 255, .78); }
+.adm-time { font-weight: 700; color: #fff; background: none; -webkit-background-clip: border-box; background-clip: border-box; filter: none; }
+.adm-who h1 { color: #fff; font-weight: 600; }
+.adm-who .adm-dp { background: #fff !important; color: #0A1F38 !important; }
+.adm-pill { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .28); color: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.adm-pill::placeholder { color: rgba(255, 255, 255, .6); }
+.adm-pill:focus-visible { border-color: #BFD8E4; box-shadow: 0 0 0 3px rgba(191, 216, 228, .3); }
+.adm-prompt { color: rgba(255, 255, 255, .78); }
+.adm-side nav button[aria-current], .adm-chips button, .adm-mtabs button[data-on], .adm-float, .adm-tip { background: #0A1F38; }
+.adm-finger { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .28); color: #fff; }
